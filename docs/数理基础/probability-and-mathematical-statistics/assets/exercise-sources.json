@@ -89,6 +89,62 @@
     {
       "file": "exercise-source-20.jpg",
       "sha256": "8792a099e63697e55b49fdd42b68059bd14f8ffc20748210dbd497243949507c"
+    },
+    {
+      "file": "test2-image-03.jpg",
+      "sha256": "258b0b2eb752ac308856b6f4f1ed6088aa47e449951569a85ef577fc69740010"
+    },
+    {
+      "file": "test2-image-05.jpg",
+      "sha256": "7bddeb06c4878fcf4accf7499019ee69b6aad65532d44f4002874448907a0044"
+    },
+    {
+      "file": "test2-image-06.jpg",
+      "sha256": "238472e05dc2f6168363bb0d64586e21dfa5b513ddbdc2b890911f6a56af614d"
+    },
+    {
+      "file": "test2-image-07.jpg",
+      "sha256": "98f35181fd0d145a5c0895114e124e28f27ad9ecb94cfa86bdb0c176344072aa"
+    },
+    {
+      "file": "test2-image-09.jpg",
+      "sha256": "2c434e256272996f9da7fcebb43595c61cfe9e90185aab7d6790cec63efa69bc"
+    },
+    {
+      "file": "test2-image-10.jpg",
+      "sha256": "35e01161ad87702b8740b3ed282f24dde5f9d5d8b64d3f57622bd85887dd939e"
+    },
+    {
+      "file": "test2-image-12.jpg",
+      "sha256": "0de396bf031508bee498deca528ac8fd35a2d42b4ec193432a5c73f4f6d3cf7f"
+    },
+    {
+      "file": "test2-image-13.jpg",
+      "sha256": "3a529de33c68f0d420a915ef9813f3fc504bd3f7ae98faa2cf5215f3dc32d872"
+    },
+    {
+      "file": "test2-image-14.jpg",
+      "sha256": "3b3133ce0442bdce4fbb956d92c0e8e2f9c0d999a7057ef975a4ace81f790b82"
+    },
+    {
+      "file": "test2-image-15.jpg",
+      "sha256": "4c1b362474ec1c80787572a029a4f6b456b2231a81e1c48216fd338c91a61d58"
+    },
+    {
+      "file": "test2-image-16.jpg",
+      "sha256": "ee247dae8ed9d6e1e20ec613864ddc249e5a9af95679d803d7fa3ded7b9ad9f6"
+    },
+    {
+      "file": "test2-image-17.jpg",
+      "sha256": "cd9644e08f9799099c81ae0cb87d97647dd2e15b16cf1719f36e1fbc49d62bb5"
+    },
+    {
+      "file": "test2-image-18.jpg",
+      "sha256": "e7e260095616b96b558c6e45d4f72406eea45c89e19126128f3f9b18b7cd1501"
+    },
+    {
+      "file": "test2-image-19.jpg",
+      "sha256": "16b16c7a95134c8b0fca8d7336d1765aae602c5442145a9622d4088f409e1f2f"
     }
   ],
   "exercises": [
@@ -437,6 +493,363 @@
         "微信图片_20261103003102_92_42.jpg"
       ],
       "additional_source": null
+    },
+    {
+      "exercise": "习题三 A32",
+      "title": "同一张表求和、最大值和最小值",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-17.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 B10",
+      "title": "积分为什么要分三段",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-14.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 A36",
+      "title": "差的密度",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-17.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 B8",
+      "title": "证明二项分布的可加性",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-14.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 A35",
+      "title": "两个独立标准正态变量",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-17.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 A38",
+      "title": "分布不同的两个极值",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-17.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题三 B12",
+      "title": "总共两处与某页两处",
+      "note": "ch03/05-sums-and-extremes.md",
+      "source_images": [
+        "test2-image-14.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题四 A3",
+      "title": "由均值反求密度",
+      "note": "ch04/01-expectation.md",
+      "source_images": [
+        "test2-image-12.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题四 B7",
+      "title": "折断后留下多长",
+      "note": "ch04/01-expectation.md",
+      "source_images": [
+        "test2-image-15.jpg"
+      ],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B6",
+      "title": "三角区域上的乘积",
+      "note": "ch04/01-expectation.md",
+      "source_images": [
+        "test2-image-15.jpg"
+      ],
+      "additional_source": "第七次作业源码"
+    },
+    {
+      "exercise": "习题四 B11",
+      "title": "圆盘上随机点离圆心多远",
+      "note": "ch04/01-expectation.md",
+      "source_images": [],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B15",
+      "title": "最远两点的平均距离",
+      "note": "ch04/01-expectation.md",
+      "source_images": [],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B9",
+      "title": "分组化验",
+      "note": "ch04/01-expectation.md",
+      "source_images": [],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B5",
+      "title": "等到正反面都出现",
+      "note": "ch04/01-expectation.md",
+      "source_images": [
+        "test2-image-15.jpg"
+      ],
+      "additional_source": "第六次作业源码"
+    },
+    {
+      "exercise": "习题四 B18",
+      "title": "无放回抽球",
+      "note": "ch04/02-variance.md",
+      "source_images": [],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B22",
+      "title": "随机改变符号",
+      "note": "ch04/02-variance.md",
+      "source_images": [],
+      "additional_source": "第七次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题四 B26",
+      "title": "同一次互斥，不同次独立",
+      "note": "ch04/03-covariance.md",
+      "source_images": [
+        "test2-image-07.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题四 B29",
+      "title": "各自正态仍可能依赖",
+      "note": "ch04/03-covariance.md",
+      "source_images": [
+        "test2-image-09.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题四 B25",
+      "title": "平方后反而独立",
+      "note": "ch04/03-covariance.md",
+      "source_images": [
+        "test2-image-07.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题四 B33",
+      "title": "从三维正态得到二维正态",
+      "note": "ch04/04-moments-and-normal-vectors.md",
+      "source_images": [
+        "test2-image-09.jpg",
+        "test2-image-03.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题四 B35",
+      "title": "平均身高超过阈值",
+      "note": "ch04/04-moments-and-normal-vectors.md",
+      "source_images": [
+        "test2-image-03.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题五 B4",
+      "title": "最大值为什么逼近上界",
+      "note": "ch05/01-law-of-large-numbers.md",
+      "source_images": [
+        "test2-image-16.jpg"
+      ],
+      "additional_source": "第八次作业源码"
+    },
+    {
+      "exercise": "习题五 B2",
+      "title": "比例误差的下界",
+      "note": "ch05/01-law-of-large-numbers.md",
+      "source_images": [
+        "test2-image-16.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题五 B5",
+      "title": "权重不等时怎样证收敛",
+      "note": "ch05/01-law-of-large-numbers.md",
+      "source_images": [
+        "test2-image-16.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题五 B6",
+      "title": "平方和、比值与根号",
+      "note": "ch05/01-law-of-large-numbers.md",
+      "source_images": [
+        "test2-image-16.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题五 B10",
+      "title": "请柬数和到场人数",
+      "note": "ch05/02-central-limit-theorem.md",
+      "source_images": [
+        "test2-image-10.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题五 B11",
+      "title": "零分人数与总得分",
+      "note": "ch05/02-central-limit-theorem.md",
+      "source_images": [
+        "test2-image-10.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题五 B9",
+      "title": "同一计数的三种算法",
+      "note": "ch05/02-central-limit-theorem.md",
+      "source_images": [
+        "test2-image-10.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题六 A1",
+      "title": "写出样本联合分布",
+      "note": "ch06/01-sample-and-statistic.md",
+      "source_images": [
+        "test2-image-05.jpg"
+      ],
+      "additional_source": "第九次作业源码"
+    },
+    {
+      "exercise": "习题六 A11",
+      "title": "把常数放回根号",
+      "note": "ch06/02-sampling-distributions.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 B3",
+      "title": "相关的两个分量先相加",
+      "note": "ch06/02-sampling-distributions.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 B2",
+      "title": "同一样本的八种写法",
+      "note": "ch06/03-normal-samples.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 A13",
+      "title": "左尾查哪一列",
+      "note": "ch06/03-normal-samples.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 B9",
+      "title": "新观测与原样本均值之差",
+      "note": "ch06/03-normal-samples.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 B10",
+      "title": "反求标准化系数",
+      "note": "ch06/03-normal-samples.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题六 B11",
+      "title": "较大方差除以较小方差",
+      "note": "ch06/03-normal-samples.md",
+      "source_images": [],
+      "additional_source": "第十次作业源码（题意据解答还原）"
+    },
+    {
+      "exercise": "习题七 A3",
+      "title": "三种密度，两种估计",
+      "note": "ch07/01-point-estimation.md",
+      "source_images": [
+        "test2-image-06.jpg",
+        "test2-image-18.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
+    },
+    {
+      "exercise": "习题七 A7",
+      "title": "参数、二阶矩和尾概率",
+      "note": "ch07/01-point-estimation.md",
+      "source_images": [
+        "test2-image-18.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
+    },
+    {
+      "exercise": "习题七 B3",
+      "title": "离散取值的频数",
+      "note": "ch07/01-point-estimation.md",
+      "source_images": [
+        "test2-image-19.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
+    },
+    {
+      "exercise": "习题七 B2",
+      "title": "标记重捕，参数是整数",
+      "note": "ch07/01-point-estimation.md",
+      "source_images": [
+        "test2-image-19.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
+    },
+    {
+      "exercise": "习题七 B6",
+      "title": "怎样选常数使误差最小",
+      "note": "ch07/02-evaluating-estimators.md",
+      "source_images": [
+        "test2-image-19.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
+    },
+    {
+      "exercise": "习题七 B7",
+      "title": "把估计量改写为样本平均的函数",
+      "note": "ch07/02-evaluating-estimators.md",
+      "source_images": [
+        "test2-image-19.jpg",
+        "test2-image-13.jpg"
+      ],
+      "additional_source": "第十一次作业源码"
     }
   ]
 }

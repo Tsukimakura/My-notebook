@@ -3,12 +3,13 @@ title: "概率论笔记图片来源与许可"
 status: draft
 tags: [math-physics, probability]
 created: 2026-10-06
-updated: 2026-11-03
+updated: 2026-12-15
 sources:
   - "PS ch1-2026.pdf"
   - "第二节课 lecture-record-20/course_content.md 与补充截图"
   - "test1/PS ch2-2026(1).pdf、PS ch3-2026.pdf 与课堂识别材料"
   - "用户提供的教材习题图片与桌面 prob-exercises"
+  - "test2 课堂记录、课件截图与第六至十一次作业"
 ---
 
 # 概率论笔记图片来源与许可
@@ -31,10 +32,15 @@ sources:
 | `joint-support-and-marginals.webp` | 二维支撑的水平、竖直扫描 | 第三章课件第 43–48 页；习题三 B4 |
 | `conditional-regions.webp` | 抛物线、三角支撑与事件交集 | 习题三 A20、B4、B5 |
 | `bivariate-normal.webp` | 不同相关参数的二维正态等密度线 | 第三章课件第 63–69 页 |
+| `sum-slices.webp` | 求和密度的积分区间与横轴投影 | 习题三 B10 |
+| `correlation-shapes.webp` | 等概率点的正负相关及非线性依赖 | §4.3 相关系数与课堂例 41 |
+| `mean-and-clt.webp` | 均值为 1 的指数样本，均值密度及标准化结果 | §5.1–5.2，按伽马分布公式计算 |
+| `upper-quantiles.webp` | 四种连续分布的右尾 5% | §6.2 上分位数 |
+| `likelihood-peaks.webp` | 伯努利与均匀分布的似然最大值 | §7.1 似然函数与端点估计 |
 
-展示图片采用 WebP；同名 SVG 为可编辑矢量版本。前六张的生成代码为 `figure-source.py`，其余八张为 `distribution-figures.py`，使用 Python、NumPy、Matplotlib、Pillow 与 Noto CJK 字体。随机模拟使用固定种子，其他图按公式绘制。源码在其所在目录输出文件。
+展示图片采用 WebP；同名 SVG 为可编辑矢量版本。前六张的生成代码为 `figure-source.py`，第七至十四张为 `distribution-figures.py`，最后五张为 `statistics-figures.py`（另需 SciPy），使用 Python、NumPy、Matplotlib、Pillow 与 Noto CJK 字体。随机模拟使用固定种子，其他图按公式绘制。源码在其所在目录输出文件。
 
-习题文字根据用户提供的教材题图转述，公式与解析重新整理、核算。`exercise-sources.json` 记录题号、所在笔记、外部原图文件名及校验值，保留来源线索。
+习题文字根据用户提供的教材题图转述，公式与解析重新整理、核算。`exercise-sources.json` 记录题号、所在笔记、外部原图文件名及校验值，保留来源线索。第六至十一次作业使用匿名图片编号，缺少完整题图的题目依据作业解答还原。
 
 这些新绘制的图片及生成代码作为本笔记库的配套资源维护，未单独声明开放许可。课件、教材和课堂识别材料的原有权利仍归各自权利人；本目录不对这些原始资料授予许可。
 

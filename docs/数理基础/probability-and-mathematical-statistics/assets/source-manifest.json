@@ -147,11 +147,67 @@
       "license": "未单独声明开放许可；本笔记库配套自绘资源",
       "attribution": "Tsukimakura's notebook",
       "sha256": "cd261dfc252a9cec17bee52b6fb3c18f3cf6040eae451713c677916c801386dd"
+    },
+    {
+      "asset": "sum-slices.webp",
+      "editable": "sum-slices.svg",
+      "type": "original-illustration",
+      "source": "习题三 B10",
+      "additional_note": "求和密度的积分区间与横轴投影",
+      "generator": "statistics-figures.py",
+      "license": "未单独声明开放许可；本笔记库配套自绘资源",
+      "attribution": "Tsukimakura's notebook",
+      "sha256": "63df3251c834e300e52c724ad8b3baeb405e31b0f7ec7e9ace5d226b01f3f3bf"
+    },
+    {
+      "asset": "correlation-shapes.webp",
+      "editable": "correlation-shapes.svg",
+      "type": "original-illustration",
+      "source": "§4.3 相关系数与课堂例 41",
+      "additional_note": "等概率点的正负相关及非线性依赖",
+      "generator": "statistics-figures.py",
+      "license": "未单独声明开放许可；本笔记库配套自绘资源",
+      "attribution": "Tsukimakura's notebook",
+      "sha256": "caf017cfa1596b1d1a4bbd716bab81b331ffb770c43a3a35b43bee351c9bf932"
+    },
+    {
+      "asset": "mean-and-clt.webp",
+      "editable": "mean-and-clt.svg",
+      "type": "original-illustration",
+      "source": "§5.1–5.2，按伽马分布公式计算",
+      "additional_note": "均值为 1 的指数样本，均值密度及标准化结果",
+      "generator": "statistics-figures.py",
+      "license": "未单独声明开放许可；本笔记库配套自绘资源",
+      "attribution": "Tsukimakura's notebook",
+      "sha256": "8a12f9f59be1b8c8bb15d4c3cffb27c14ff2426917e43cb149d536bd619638ca"
+    },
+    {
+      "asset": "upper-quantiles.webp",
+      "editable": "upper-quantiles.svg",
+      "type": "original-illustration",
+      "source": "§6.2 上分位数",
+      "additional_note": "四种连续分布的右尾 5%",
+      "generator": "statistics-figures.py",
+      "license": "未单独声明开放许可；本笔记库配套自绘资源",
+      "attribution": "Tsukimakura's notebook",
+      "sha256": "e1a7f091e23bebf4a7662b6c2b78dca06f814b47570f6d592d3ff09e4c4b0a87"
+    },
+    {
+      "asset": "likelihood-peaks.webp",
+      "editable": "likelihood-peaks.svg",
+      "type": "original-illustration",
+      "source": "§7.1 似然函数与端点估计",
+      "additional_note": "伯努利与均匀分布的似然最大值",
+      "generator": "statistics-figures.py",
+      "license": "未单独声明开放许可；本笔记库配套自绘资源",
+      "attribution": "Tsukimakura's notebook",
+      "sha256": "5aed729d9fc3a6e474264899067cf9bb090def4f4878eeea1ac47b7d9dff0a43"
     }
   ],
-  "updated": "2026-11-03",
+  "updated": "2026-12-15",
   "generators": [
     "figure-source.py",
-    "distribution-figures.py"
+    "distribution-figures.py",
+    "statistics-figures.py"
   ]
 }
