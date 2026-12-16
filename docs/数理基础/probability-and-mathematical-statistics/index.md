@@ -3,7 +3,7 @@ title: "概率论和数理统计（Probability and Mathematical Statistics）"
 status: draft
 tags: [math-physics, probability, statistics, course]
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "黄炜：《概率论和数理统计》，2026–2027 秋冬，PS ch1-2026.pdf"
   - "课堂识别：lecture-record-19/course_content.md"
@@ -19,8 +19,8 @@ sources:
 
 | 复习资料 | 知识与题型 | 练习与解答 |
 | --- | --- | --- |
-| 第二次小测（至 §7.2） | [复习提纲与 42 道作业索引](materials/quiz-2-review.md) | [12 道重点题与标准解答](materials/quiz-2-key-problems.md) |
-| 第一次小测（至 §3.4） | [知识主线与题型归纳](materials/quiz-1-review.md) | [重点题目与标准解答](materials/quiz-1-key-problems.md) |
+| 第二次小测（至 §7.2） | [四问自测与复习顺序](materials/quiz-2-review.md#start) · [42 道作业索引](materials/quiz-2-review.md#homework) | [12 道重点题与标准解答](materials/quiz-2-key-problems.md) |
+| 第一次小测（至 §3.4） | [公式速查与 40 道作业索引](materials/quiz-1-review.md) | [重点题目与标准解答](materials/quiz-1-key-problems.md) |
 
 [第一次小测打印资料：知识讲解（12 页）与重点题解（6 页）](materials/open-book.md)
 
