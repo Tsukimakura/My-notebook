@@ -17,11 +17,12 @@ sources:
 
 # 概率论和数理统计（Probability and Mathematical Statistics）
 
-[第一次小测复习：知识主线与题型归纳](materials/quiz-1-review.md)
+| 复习资料 | 知识与题型 | 练习与解答 |
+| --- | --- | --- |
+| 第二次小测（至 §7.2） | [复习提纲与 42 道作业索引](materials/quiz-2-review.md) | [12 道重点题与标准解答](materials/quiz-2-key-problems.md) |
+| 第一次小测（至 §3.4） | [知识主线与题型归纳](materials/quiz-1-review.md) | [重点题目与标准解答](materials/quiz-1-key-problems.md) |
 
-[第一次小测：重点题目与标准解答](materials/quiz-1-key-problems.md)
-
-[开卷资料：知识讲解（12 页）与重点题解（6 页）](materials/open-book.md)
+[第一次小测打印资料：知识讲解（12 页）与重点题解（6 页）](materials/open-book.md)
 
 ## 第一章：概率论的基本概念（Introduction to Probability）
 
