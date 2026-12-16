@@ -3,7 +3,7 @@ title: "§3.3 二维连续分布与条件密度（Continuous Joint Distributions
 status: draft
 tags: [math-physics, probability, joint-density, conditional-density]
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-15
 sources:
   - "黄炜：PS ch3-2026.pdf，第 38–62、70–71 页"
   - "test1/lecture-record-24/course_content.md，约 38:00–120:00，及对应截图"
@@ -141,6 +141,8 @@ $$
 $$
 f_{Y\mid X}(y\mid x)=\frac{f(x,y)}{f_X(x)}.
 $$
+
+例如在三角形 $0<y<x<1$ 上均匀取点。已知 $Y=0.4$，就沿水平线看 $0.4<x<1$ 这一段。$X$ 在这段内均匀，所以 $P(X<0.7\mid Y=0.4)=(0.7-0.4)/(1-0.4)=1/2$。若密度不均匀，改用密度积分代替长度。
 
 固定条件后，以该截线的边际密度归一化：
 

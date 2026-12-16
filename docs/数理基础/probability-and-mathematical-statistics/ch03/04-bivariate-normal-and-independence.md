@@ -3,7 +3,7 @@ title: "§3.3–3.4 二维正态与随机变量独立性（Bivariate Normal and 
 status: draft
 tags: [math-physics, probability, bivariate-normal, independence]
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-15
 sources:
   - "黄炜：PS ch3-2026.pdf，第 63–69、72–82 页"
   - "test1/lecture-record-24/course_content.md，约 107:00–142:00，及对应截图"
@@ -176,7 +176,9 @@ $$
 \implies\rho=0.
 $$
 
-前提是**联合二维正态**；边际各自正态不够。
+前提是**联合二维正态**。单看两个边际，即使都服从标准正态，零相关也未必独立。一个[随机改变符号的反例](../ch04/03-covariance.md#b29)能保留两个变量完全相同的绝对值。
+
+独立还可以用来[求和、最大值和最小值的分布](05-sums-and-extremes.md)。
 
 ## 例：独立指数寿命的比较
 

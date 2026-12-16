@@ -3,7 +3,7 @@ title: "§2.1–2.2 随机变量与离散分布（Random Variables and Discrete 
 status: draft
 tags: [math-physics, probability, random-variable, discrete-distribution]
 created: 2026-11-03
-updated: 2026-11-04
+updated: 2026-12-15
 sources:
   - "黄炜：PS ch2-2026(1).pdf，第 4–36 页"
   - "test1/lecture-record-21/course_content.md，约 67:00–142:00，及对应截图"
@@ -158,6 +158,8 @@ B(n,p)\approx\operatorname{Pois}(np).
 $$
 
 极限条件为 $n\to\infty,p\to0,np\to\lambda$；$n>10,p<0.1$ 仅为经验判断，不保证尾概率精度。
+
+同一道题可能有三种算法。求精确值用二项分布，稀有事件可用泊松近似，成功与失败的期望次数都较大时还可用[正态近似](../ch05/02-central-limit-theorem.md#b9)。
 
 如 $X\sim B(1000,1/200)$，$P(X\ge3)\approx0.8760$；泊松近似取 $\lambda=np=5$，得 0.8753。解答须列模型与概率式。
 
