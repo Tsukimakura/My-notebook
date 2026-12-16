@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-15",
   "source": "用户提供的教材题图与作业资料",
   "rights": "教材与题图权利归原权利人；不重新发布原始题图；题意转述与解析见笔记",
   "solution_cross_references": [
@@ -97,70 +97,70 @@
       "title": "至少、最多与恰好",
       "note": "ch01/01-sample-space-and-events.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 B1",
       "title": "包含关系与互斥",
       "note": "ch01/02-frequency-and-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 B2",
       "title": "随机猜两张脸谱",
       "note": "ch01/03-classical-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A10",
       "title": "两颗骰子与条件样本空间",
       "note": "ch01/03-classical-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A12",
       "title": "两次抽球的三种事件",
       "note": "ch01/03-classical-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A14",
       "title": "无序颜色组合与固定顺序",
       "note": "ch01/03-classical-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A15",
       "title": "指定车辆的配对",
       "note": "ch01/03-classical-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A20",
       "title": "选盒与转球",
       "note": "ch01/05-conditional-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 A22",
       "title": "优质品的来源",
       "note": "ch01/05-conditional-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 B6",
       "title": "第一次观察后更新组别",
       "note": "ch01/05-conditional-probability.md",
       "source_images": [],
-      "additional_source": "用户在本会话上传的原题图片"
+      "additional_source": "教材原题图片"
     },
     {
       "exercise": "习题一 B10",
@@ -438,6 +438,5 @@
       ],
       "additional_source": null
     }
-  ],
-  "conversation_notes": "原始讨论仅作本地校订线索；公开题意与解答已整理在对应笔记中。"
+  ]
 }
