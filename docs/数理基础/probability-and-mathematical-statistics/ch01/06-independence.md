@@ -3,7 +3,7 @@ title: "§1.5 事件的独立性（Independence）"
 status: draft
 tags: [math-physics, probability, independence]
 created: 2026-11-03
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "黄炜：PS ch1-2026.pdf，第 93–113 页"
   - "test1/lecture-record-21/course_content.md，约 04:00–66:00，及对应课堂截图"
@@ -13,53 +13,12 @@ sources:
 
 # §1.5 事件的独立性（Independence）
 
-## 两个事件相互独立
+## 独立与互斥
 
-若
+- **独立（independent）**要求 $P(AB)=P(A)P(B)$。若 $P(B)>0$，等价于 $P(A\mid B)=P(A)$。将任一事件换成补事件仍独立，因为 $P(A^cB)=P(B)-P(AB)=P(A^c)P(B)$。
+- **互斥（mutually exclusive）**要求 $AB=\varnothing$。若两者概率均为正，互斥就不独立。例如同一掷不可能同时出 1 点和 6 点，不同次独立投掷却可以分别出这两点。见[两种点数的计数为什么负相关](../ch04/03-covariance.md#b26)。
 
-$$
-P(A\cap B)=P(A)P(B),
-$$
-
-则称 $A,B$ **相互独立（independent）**。定义不需要 $P(A),P(B)$ 为正。
-
-$P(B)>0$ 时等价于 $P(A\mid B)=P(A)$；$P(A)>0$ 时等价于 $P(B\mid A)=P(B)$：另一事件发生不改变其概率。
-
-例如，袋中有 8 件正品、2 件次品，$A_i$ 表示第 $i$ 次取到正品：
-
-- 放回并充分混合后抽取：$P(A_2\mid A_1)=8/10=P(A_2)$，两次结果独立。
-- 不放回抽取：$P(A_2\mid A_1)=7/9\ne8/10$，不独立。
-
-### 取补不改变独立性
-
-以下四个命题等价：
-
-$$
-A\perp B,\qquad A^c\perp B,\qquad A\perp B^c,\qquad A^c\perp B^c.
-$$
-
-其中 $\perp$ 表示独立。证明例如
-
-$$
-P(A^cB)=P(B)-P(AB)
-=P(B)[1-P(A)]=P(A^c)P(B).
-$$
-
-### 独立与互斥（Mutually Exclusive）
-
-| 概念 | 数学条件 | 含义 |
-| --- | --- | --- |
-| 独立 | $P(AB)=P(A)P(B)$ | 概率不因另一个事件发生而改变 |
-| 互斥 | $AB=\varnothing$ | 两者不能同时发生 |
-
-例如掷一次骰子，出现 1 点和出现 6 点互斥。已知出了 1 点，出现 6 点的概率就从 $1/6$ 降为 0。若掷两次，第一掷出 1 点与第二掷出 6 点则可以独立。这个区别也决定了[两种点数的计数为什么负相关](../ch04/03-covariance.md#b26)。
-
-若 $P(A)P(B)>0$，互斥与独立不能同时成立。概率为 0 或 1 的事件与任意事件独立。特别地，$A$ 与自身独立当且仅当
-
-$$
-P(A)=P(A)^2
-\iff P(A)\in\{0,1\}.
-$$
+概率为 0 或 1 的事件与任意事件独立。$A$ 与自身独立等价于 $P(A)=P(A)^2$，也只有这两种情况。
 
 ## 多个事件：两两独立与相互独立
 

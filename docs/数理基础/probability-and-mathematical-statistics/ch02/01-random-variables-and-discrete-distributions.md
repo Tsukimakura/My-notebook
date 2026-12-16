@@ -3,7 +3,7 @@ title: "§2.1–2.2 随机变量与离散分布（Random Variables and Discrete 
 status: draft
 tags: [math-physics, probability, random-variable, discrete-distribution]
 created: 2026-11-03
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "黄炜：PS ch2-2026(1).pdf，第 4–36 页"
   - "test1/lecture-record-21/course_content.md，约 67:00–142:00，及对应截图"
@@ -13,63 +13,17 @@ sources:
 
 # §2.1–2.2 随机变量与离散分布（Random Variables and Discrete Distributions）
 
-## 随机变量：把试验结果映射为实数
+## 随机变量与分布律（PMF）
 
-**随机变量（random variable, r.v.）**是定义在样本空间上的实值函数
+**随机变量（random variable）**把试验结果映射为实数，$X:S\to\mathbb R$。例如抛三次硬币，$X$ 记正面数，$\{X=1\}$ 是事件，包含 HTT、THT、TTH 三种结果。大写 $X$ 表示变量，小写 $x$ 表示取值。
 
-$$
-X:S\to\mathbb R,\qquad \omega\mapsto X(\omega).
-$$
-
-映射规则确定，输入结果随机；大写 $X$ 表示变量，小写 $x$ 表示取值。
-
-例如抛三次硬币，$S$ 的结果为 HHH、HHT 等，$X$ 定义为正面数，则
-
-$$
-\{X=1\}=\{\mathrm{HTT},\mathrm{THT},\mathrm{TTH}\}.
-$$
-
-$X$ 是函数，$\{X=x\}$、$\{X\in I\}$ 是事件，$P(X=x)$、$P(X\in I)$ 是概率数值。
-
-**分布（distribution）**描述取值及其概率。
-
-## 离散型随机变量与分布律（PMF）
-
-若全部可能取值有限或可列无限，称为**离散型随机变量（discrete random variable）**。其**概率质量函数／分布律（probability mass function, PMF）**为
-
-$$
-p_k=P(X=x_k),\qquad k=1,2,\ldots.
-$$
-
-PMF 直接给出每个取值的概率。分布律须包含取值和概率，满足
-
-$$
-p_k\ge0,\qquad\sum_kp_k=1.
-$$
-
-不同取值对应的事件互斥，因此
-
-$$
-P(X\in I)=\sum_{x_k\in I}p_k.
-$$
-
-列 PMF：列全取值 → 求对应事件概率 → 检查非负、和为 1。
+若取值有限或可列无限，$X$ 是离散型的。**分布律（probability mass function）**列出每个取值 $x_k$ 和概率 $p_k=P(X=x_k)$。各点概率非负、和为 1，区间概率为 $P(X\in I)=\sum_{x_k\in I}p_k$。
 
 ### 作业｜习题二 A2：归一化与区间概率
 
 **题目。**$P(X=i)=c(5-i)$，$i=1,2,3,4$。求 $c$ 和 $P(1.5<X\le3)$。
 
-**解析。**
-
-$$
-1=c(4+3+2+1)\implies c=\frac1{10}.
-$$
-
-区间内只有取值 2、3，故
-
-$$
-P(1.5<X\le3)=P(X=2)+P(X=3)=\frac3{10}+\frac2{10}=\frac12.
-$$
+**解析。**由 $c(4+3+2+1)=1$ 得 $c=1/10$。区间内只有 2、3，故 $P(1.5<X\le3)=(3+2)/10=1/2$。
 
 ## 常见离散分布与模型选择
 
@@ -86,17 +40,7 @@ $$
 
 自绘。依次为固定试验数的成功数、事件计数、首次成功的等待次数。[来源与许可](../assets/README.md)。
 
-### 伯努利分布与二项分布
-
-**伯努利试验（Bernoulli trial）**只有成功／失败两种结果。成功记 1、失败记 0，则 $X\sim\operatorname{Bernoulli}(p)=B(1,p)$。
-
-**$n$ 重伯努利试验（Bernoulli scheme）**要求各次独立、成功率同为 $p$。成功数（number of successes）$X\sim B(n,p)$：指定顺序概率为 $p^k(1-p)^{n-k}$，成功位置有 $\binom nk$ 种。
-
-$$
-P(X=k)=\binom nkp^k(1-p)^{n-k}.
-$$
-
-由二项式定理得归一性。二项分布固定试验数、数成功次数；几何和负二项分布数等待次数。
+一次伯努利试验（Bernoulli trial）用 1、0 表示成功、失败。独立重复 $n$ 次，成功率同为 $p$。恰好成功 $k$ 次有 $\binom nk$ 种位置选法，每种概率为 $p^k(1-p)^{n-k}$，相乘即得二项分布。
 
 ### 泊松分布（Poisson Distribution）
 
