@@ -13,11 +13,11 @@ sources:
 
 **小测范围到 §7.2，重点是第四至六章和 §7.1–7.2。** 开卷，可用纸质资料，不能用电子设备，无需计算器。解答写出关键依据和计算过程。
 
-[重点题目与标准解答](quiz-2-key-problems.md) · [42 道作业索引](#homework) · [第一次小测速查](quiz-1-review.md)
+[重点题目与标准解答](quiz-2-key-problems.md) · [数学工具速查](mathematical-toolkit.md) · [42 道作业索引](#homework) · [第一次小测速查](quiz-1-review.md)
 
 ## 前三章忘了，先做这四问 { #start }
 
-先在纸上列式。能写出来就直接做下面的六道题。排列组合、抽签、错排可以等碰到相应题型再查。
+先在纸上列式。忘了怎么算，查[定积分](mathematical-toolkit.md#integral)和[二重积分](mathematical-toolkit.md#region)。会做就直接练下面的六道题。排列组合、抽签、错排可以等碰到相应题型再查。
 
 1. $f_X(x)=2x$，$0<x<1$，其余为零。$P(X\le 1/2)$ 和 $E(X)$ 的积分分别怎么写？
 2. $f(x,y)=2$，$0<y<x<1$，其余为零。固定 $x$ 时，$y$ 从哪积到哪？$X,Y$ 独立吗？

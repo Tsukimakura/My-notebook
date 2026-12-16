@@ -3,7 +3,7 @@ title: "第二次小测：重点题目与标准解答"
 status: draft
 tags: [math-physics, probability, statistics, review, quiz, exercises]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - "test2 第 1–6 讲课堂例题、第六至十一次作业"
   - "下列题目按所注习题或课堂模型改编，变式另列"
@@ -11,7 +11,7 @@ sources:
 
 # 第二次小测：重点题目与标准解答
 
-[复习提纲与作业索引](quiz-2-review.md) · [常用分布的均值与方差](../ch04/02-variance.md#moments) · [分位数表的读法](../ch06/02-sampling-distributions.md#quantile)
+[复习提纲与作业索引](quiz-2-review.md) · [数学工具速查](mathematical-toolkit.md) · [常用分布的均值与方差](../ch04/02-variance.md#moments) · [分位数表的读法](../ch06/02-sampling-distributions.md#quantile)
 
 时间紧时先做 **1、3、5、7、9、11**。每题先写第一行算式，再展开核对。
 
@@ -44,6 +44,8 @@ sources:
     于是 $\operatorname{Cov}(X,Y)=1/4-(2/3)(1/3)=1/36$，两者不独立。也能从 $Y<X$ 看出 $X$ 大时 $Y$ 可取的范围更宽。
 
     **变式。**求 $E(X-Y)$ 直接相减得 $1/3$，无需先求差的密度。
+
+    [怎样换积分顺序](mathematical-toolkit.md#region)
 
 ## 2．两类计数的相关系数 { #q2 }
 
@@ -108,6 +110,8 @@ sources:
 
     **变式。**若把分子换成 $\sum X_i$，极限变成 0，因为 $E(X)=0$。
 
+    [绝对值与对称积分](mathematical-toolkit.md#integral)
+
 ## 6．从出席人数反推座位数 { #q6 }
 
 **题目（[五 B10](../ch05/02-central-limit-theorem.md#b10) 变式）。**800 封请柬，每封独立带来 0、1、2 人，概率为 0.2、0.3、0.5。希望到场人数不超过座位数的概率约为 95% 或更高。按不校正的正态近似，安排多少座位？给定 $z_{0.05}=1.645$。
@@ -146,6 +150,8 @@ $$
 
     **变式。**将 $C$ 分母的 $S$ 换为 $\sigma$ 后，$C^2$ 服从 $\chi^2(1)$。
 
+    [两种平方和怎样换算](mathematical-toolkit.md#sum)
+
 ## 8．两组样本，标准误怎么算 { #q8 }
 
 **题目（[六 B10](../ch06/03-normal-samples.md#b10) 变式）。**从同一正态总体独立抽两组，每组 6 个。求正数 $c$ 使 $c(\bar X-\bar Y)/\sqrt{S_1^2+S_2^2}$ 服从 $t$ 分布，并写自由度。
@@ -180,6 +186,8 @@ $$
 
     得 $\hat\theta_L=-n/\sum\ln X_i$，因 $\ln X_i<0$，结果为正。又 $F(x)=x^\theta$，故由不变性，所求估计量为 $(1/2)^{\hat\theta_L}$。
 
+    [取对数后怎样逐项求导](mathematical-toolkit.md#opt)
+
 ## 10．参数在下界，似然没有驻点 { #q10 }
 
 **题目（[七 A3 第三问](../ch07/01-point-estimation.md#a3)）。**总体均匀分布在 $[\theta,2)$，样本均值为 1.093，最小值 0.35。求 $\theta$ 的矩估计值和极大似然估计值。
@@ -208,6 +216,8 @@ $$
 
     对任意 $\varepsilon>0$，$P(|T-\theta|\ge\varepsilon)\le\theta^2/[(n+1)\varepsilon^2]\to0$。所以这个估计量虽有偏，仍相合。
 
+    [二次函数如何取最小值](mathematical-toolkit.md#opt)
+
 ## 12．怎样证明极大似然估计量相合 { #q12 }
 
 **题目（[七 B7](../ch07/02-evaluating-estimators.md#b7) 变式）。**沿用第 9 题的分布，证明 $\hat\theta_L=-n/\sum\ln X_i$ 是 $\theta$ 的相合估计量。
@@ -223,3 +233,5 @@ $$
     所以 $Y_i$ 相互独立且均服从速率为 $\theta$ 的指数分布，$E(Y_i)=1/\theta$。大数定律给出 $\bar Y\xrightarrow{P}1/\theta$。极限为正，倒数函数在此连续，故 $\hat\theta_L\xrightarrow{P}\theta$。
 
     **变式。**若上界从 1 改为已知常量 $a>0$，密度相应改为 $\theta x^{\theta-1}/a^\theta$，取 $Y_i=\ln(a/X_i)$ 即可。
+
+    [负对数不等式与极限](mathematical-toolkit.md#limit)
