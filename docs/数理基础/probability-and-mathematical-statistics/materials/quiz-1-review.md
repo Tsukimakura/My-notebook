@@ -12,7 +12,7 @@ sources:
 
 # 第一次小测复习：知识主线与题型归纳
 
-[重点题与解答](quiz-1-key-problems.md) · [40 道作业按考点查](#homework) · [第二次小测前的自测](quiz-2-review.md#start)
+[小测真题与解析](quiz-1-exam.md) · [重点题与解答](quiz-1-key-problems.md) · [40 道作业按考点查](#homework) · [第二次小测前的自测](quiz-2-review.md#start)
 
 ## 事件与概率
 

@@ -20,7 +20,7 @@ sources:
 | 复习资料 | 知识与题型 | 练习与解答 |
 | --- | --- | --- |
 | 第二次小测（至 §7.2） | [四问自测与复习顺序](materials/quiz-2-review.md#start) · [42 道作业索引](materials/quiz-2-review.md#homework) | [12 道重点题与标准解答](materials/quiz-2-key-problems.md) |
-| 第一次小测（至 §3.4） | [公式速查与 40 道作业索引](materials/quiz-1-review.md) | [重点题目与标准解答](materials/quiz-1-key-problems.md) |
+| 第一次小测（至 §3.4） | [公式速查与 40 道作业索引](materials/quiz-1-review.md) | [真题与解析](materials/quiz-1-exam.md) · [重点题目与标准解答](materials/quiz-1-key-problems.md) |
 
 [做题用的数学工具](materials/mathematical-toolkit.md) · [第一次小测打印资料：知识讲解（12 页）与重点题解（6 页）](materials/open-book.md)
 
