@@ -3,7 +3,7 @@ title: "概率论和数理统计（Probability and Mathematical Statistics）"
 status: draft
 tags: [math-physics, probability, statistics, course]
 created: 2026-10-06
-updated: 2026-12-16
+updated: 2026-12-17
 sources:
   - "黄炜：《概率论和数理统计》，2026–2027 秋冬，PS ch1-2026.pdf"
   - "课堂识别：lecture-record-19/course_content.md"
@@ -16,6 +16,8 @@ sources:
 ---
 
 # 概率论和数理统计（Probability and Mathematical Statistics）
+
+[**第二次小测开卷资料 · PDF**](materials/assets/open-book/probability-quiz-2.pdf)　A4 双栏，14 页，双面打印 7 张。
 
 | 复习资料 | 知识与题型 | 练习与解答 |
 | --- | --- | --- |

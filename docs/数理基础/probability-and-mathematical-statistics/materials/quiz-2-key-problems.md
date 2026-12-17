@@ -3,13 +3,15 @@ title: "第二次小测：重点题目与标准解答"
 status: draft
 tags: [math-physics, probability, statistics, review, quiz, exercises]
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-17
 sources:
   - "test2 第 1–6 讲课堂例题、第六至十一次作业"
   - "下列题目按所注习题或课堂模型改编，变式另列"
 ---
 
 # 第二次小测：重点题目与标准解答
+
+[**第二次小测开卷资料 · PDF**](assets/open-book/probability-quiz-2.pdf)　A4 双栏，14 页，双面打印 7 张。
 
 [复习提纲与作业索引](quiz-2-review.md) · [数学工具速查](mathematical-toolkit.md) · [常用分布的均值与方差](../ch04/02-variance.md#moments) · [分位数表的读法](../ch06/02-sampling-distributions.md#quantile)
 
