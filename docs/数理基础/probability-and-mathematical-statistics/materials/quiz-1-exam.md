@@ -3,10 +3,10 @@ title: "第一次小测真题与解析"
 status: draft
 tags: [math-physics, probability, quiz, exam, exercises]
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 sources:
   - "第一次小测试卷照片，题目按图转录"
-  - "test2 第 3 讲 course_87789_sub_1997993/course_content.md，117:34–132:19，小测讲评与分值"
+  - "test2 第 3 讲 课堂记录，117:34–132:19，小测讲评与分值"
 ---
 
 # 第一次小测真题与解析
