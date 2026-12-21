@@ -9,6 +9,6 @@
     "fake-indexeddb": "6.2.7",
     "jsdom": "29.1.1",
     "katex": "0.18.4",
-    "markdown-it": "15.0.3"
+    "markdown-it": "15.1.0"
   }
 }
